@@ -11,3 +11,10 @@ test-results
 .vercel
 .DS_Store
 *.log
+
+# GuideSoft Secret Safety
+*.pem
+*.key
+node_modules/
+!.env.example
+!.env.production.example
